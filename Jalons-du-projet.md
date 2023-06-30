@@ -1,3 +1,6 @@
+_Note : Les jalons ci-dessous ont été ajoutés en tant que Milestones sur Github : https://github.com/JoffreyLGT/e-commerce-mlops/milestones_
+
+
 # Étape 0/ Cadrage (Notre première réunion) : Deadline 30 Juin
 
 - Rencontre et présentation de l'équipe
