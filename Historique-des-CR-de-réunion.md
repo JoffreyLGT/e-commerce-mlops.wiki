@@ -1,13 +1,27 @@
 ### 2023-07-03 Meeting d’organisation
 👥 Landry, Arnaud, Joffrey
-Organisation à proposer :
-1. utilisation maximale de Github
-- Github project pour créer des boards
-- Github wiki pour stocker toutes les informations, y comprit les comptes rendus de reunion
-2. Redaction du cahier des charges : markdown vs Google doc ? Je pense que tout faire sur Github nous apportera une bien meilleure visibilité pour la suite.
 
-Références :
-- [Guide de démarrage du Markdown sur Gith](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
+####  Organisation définie 
+1. Utiliser le moins d'outils possibles, mais utiliser les bons outils !
+2. Utilisation maximale de Github
+	- Utiliser Github project pour le board Kanban
+	- Github wiki pour stocker toutes les informations statiques et définitives (qui ne sont pas modifiées quotidiennement mais toujours gardées à jour).
+	- Issues pour logger les tâches et Milestone pour définir les jalons contenant les livrables
+3. Google Doc pour la rédaction du cahier des charges et des documents collaboratifs
+4. Slack pour les échanges par écrit
+5. Facetime pour les réunions
+
+#### Notes
+- Vincent nous a indiqué que nous pouvons lui envoyer des messages sur Slack en le notifiant avec nos questions. Il nous répondra dans la soirée.
+- Passage en revue des différentes étapes permettant de cadrer le projet avant la rédaction du cahier des charges. Voir la section [Préparation du projet](https://docs.google.com/document/d/1Zq22f4v_pALEFD-n6f0JxPaLBFno-5ni0fQN4Lly47Q/edit#heading=h.ft3zfd3xzgmu).
+- Prochaine réunion : Machine learning Kanvas et début de la rédaction du cahier des charges le Mardi 4 Juillet à 10h
+
+#### Références
+- [Guide de démarrage du Markdown sur Github](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/about-writing-and-formatting-on-github)
+- [Lien vers le Github du projet](https://github.com/JoffreyLGT/e-commerce-mlops)
+- [Lien vers le Kanban en cours](https://github.com/users/JoffreyLGT/projects/1)
+- [Lien vers le Machine Learning Kanvas](https://docs.google.com/document/d/1MbIGVPfpu8y1DVvhnzCnkgwRmWArD4Wenz14g6r6AEk/edit)
+- [Cahier des charges](https://docs.google.com/document/d/1Zq22f4v_pALEFD-n6f0JxPaLBFno-5ni0fQN4Lly47Q/edit#heading=h.ft3zfd3xzgmu)
 
 ### 2023-06-28 Presentation du projet Rakuten de la formation DataScientest
 👥 Landry, Arnaud, Joffrey
