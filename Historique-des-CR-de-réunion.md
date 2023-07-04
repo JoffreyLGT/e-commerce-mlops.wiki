@@ -1,3 +1,9 @@
+### 2023-07-04 Redaction du Machine Learning Canvas
+👥 Landry, Arnaud, Joffrey
+
+- Rédaction du [Machine Learning Canvas](https://docs.google.com/document/d/1ecUo3atN3kLx4I9HZoi9i6jqFmZmnuGlIfHicnJx5ps/edit)
+- Prochaine réunion : Rédaction du cahier des charges le 5 Juillet à 14h.
+
 ### 2023-07-03 Meeting d’organisation
 👥 Landry, Arnaud, Joffrey
 
