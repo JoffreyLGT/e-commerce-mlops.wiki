@@ -1,3 +1,11 @@
+### 2023-07-06 Relecture des parties rédigées du Cahier Des Charges
+👥 Landry, Arnaud, Joffrey
+
+- Pour information, la réunion était initialement prévue le 5 Juillet à 14h.
+- Mise en commun des idées sur la rédaction du cahier des charges.
+- Alignement concernant la direction et la hauteur devant être prise vis-à-vis du projet, et donc définition du niveau de détails devant être intégré au CDC.
+- Prochaine réunion : Relecture de la première version du CDC le 7 Juillet à 15:00.
+
 ### 2023-07-04 Redaction du Machine Learning Canvas
 👥 Landry, Arnaud, Joffrey
 
