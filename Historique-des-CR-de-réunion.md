@@ -1,3 +1,10 @@
+### 2023-07-07 Conception de la base de donnée et du diagramme d'architecture
+👥 Landry, Arnaud, Joffrey
+
+- Modélisation d'une BDD.
+- Création d'un diagramme d'architecture.
+- Prochaine réunion : centralisation de nos questions en vu du meeting avec Vincent.
+
 ### 2023-07-06 Relecture des parties rédigées du Cahier Des Charges
 👥 Landry, Arnaud, Joffrey
 
