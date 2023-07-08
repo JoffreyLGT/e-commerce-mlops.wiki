@@ -5,3 +5,4 @@ Ce wiki contient toutes les informations sur le projet e-commerce-mlops, allant 
 # Gestion de projet
 
 * [[Jalons du projet]]
+* [[Historique des CR de réunion]]
