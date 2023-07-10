@@ -1,3 +1,12 @@
+### 2023-07-10 Relecture de la première version du cahier des charges
+👥 Landry, Arnaud, Joffrey
+
+- Cahier des charges écrit en repartant de zéro pour se recentrer autour du modèle.
+- Il ne reste plus que la partie Schéma d'implémentation à remplir (schéma à réaliser et rédaction des explications).
+- Relecture et correction du cahier des charges.
+- Ajout de nos questions à poser à Vincent lors du prochain point projet en commentaire dans le CDC. 
+- Prochaine réunion : Point projet avec Vincent le 11 Juillet à 14:00.
+
 ### 2023-07-07 Conception de la base de donnée et du diagramme d'architecture
 👥 Landry, Arnaud, Joffrey
 
