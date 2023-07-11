@@ -1,3 +1,21 @@
+### 2023-07-11 Point d'avancement projet avec Vincent
+👥 Landry, Arnaud, Joffrey, Vincent
+
+- Introduction du parcours de Joffrey et de Vincent.
+- Démo de notre Github et explication concernant notre gestion de projet et nos méthodes de travail en équipe.
+- Présentation de notre Cahier des charges section par section.
+- Vincent nous a indiqué que nous pouvons utiliser  [Cookiecutter](https://cookiecutter.readthedocs.io/en/stable/) pour déterminer notre architecture projet.
+- La gestion des droits utilisateurs devra être fait via l'API.
+- Nous devons partir du principe que le traffic sur notre API sera modeste dans un premier temps, puis nous testerons la monté en charge.
+- Rédiger un paragraphe pour l'indiquer dans la section sur l'écriture des logs.
+- Nous avons dépasser le créneau de 1h fixé de 15 minutes. De ce fait, notre prochain meeting durera 90 minutes pour nous permettre de rentrer dans les détails sans mettre Vincent en retard.
+- Prochain point avec Vincent le lundi 24 juillet de 13:30 à 15:00.
+- Liste des questions pour Vincent :
+	- Dans la liste des livrables du jalon 1, il est indiqué "- Une base de données identifiée et utilisable (accessible depuis le README.md)". De quelle base de données parlons-nous ? Celle contenant les données d'entrainement ? Une base de données que nous mettons en place dans le cadre de notre projet ? Si celle-ci doit être accessible depuis le README.md, doit-on la mettre en ligne ?
+	- Tests unitaires : il est demandé que les tests soient intégrés dans les Github actions. Comment intégrer des tests sur l'entrainement du modèle ? Que doit-on testé ? Nous sommes sur un modèle de Deep learning.
+	- Cahier des charges
+		- Est-ce que le niveau de détails du modèle présentés lors de notre réunion est suffisant ?
+
 ### 2023-07-10 Relecture de la première version du cahier des charges
 👥 Landry, Arnaud, Joffrey
 
