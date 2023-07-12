@@ -1,3 +1,10 @@
+### 2023-07-12 Point d'organisation sur la création de l'API
+👥 Landry, Arnaud, Joffrey
+
+- Passage en revue des fonctionnalités du boilerplate [Fast API / Docker / PostgreSQL](https://fastapi.tiangolo.com/project-generation/)
+- L'objectif maintenant est de le faire fonctionner sur nos machines, puis de passer en revue les fonctionnalités et éventuellement retirer ce qui est inutile.
+- Prochaine point le Lundi 17 Juillet à 10h pour faire la synthèse de ce qu'on a appris.
+
 ### 2023-07-11 Point d'avancement projet avec Vincent
 👥 Landry, Arnaud, Joffrey, Vincent
 
