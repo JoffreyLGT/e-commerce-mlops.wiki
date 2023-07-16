@@ -1,4 +1,6 @@
-_Note: the information bellow are Joff's notes while trying to have the [full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql) working._
+_Note: the information bellow are Joff's notes while trying to have the [full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql) working. Since it's a copy/paste from my note app (Obsidian), formatting might have some issues since the Markdown editors are different._
+
+
 2023-07-14 21:16 #project #active #fastapi #datascience 
 
 ## 🎯 Objective
