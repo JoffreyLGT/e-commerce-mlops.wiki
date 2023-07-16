@@ -1,6 +1,12 @@
 _Note: the information bellow are Joff's notes while trying to have the [full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql) working. Since it's a copy/paste from my note app (Obsidian), formatting might have some issues since the Markdown editors are different._
 
-2023-07-14 21:16 #project #active #fastapi #datascience 
+Started: 2023-07-14 21:16
+MOC: [[MLOPS Project Rakuten]]
+Tags: #project #active #fastapi #datascience 
+
+## 🟠 Current state: on hold
+Regarding the requirements of the project and the definition of done, I doubt it would be useful to use this stack. We would most probably spend more time learning technologies and libraries to understand the stack and build something around it instead to build something new from scratch and add extra technologies only when needed.
+This must be discussed with the team.
 
 ## 🎯 Objective
 - Install the template provided by FastAPI to start with a decent boilerplate.
@@ -13,13 +19,16 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 
 ## 📒 Tasks
 - [x] Ensure everything is working. ✅ 2023-07-16
-- [ ] Check how to frontend is built
-- [ ] Look for information regarding the libraries used in the stack.
+- [x] Check how to frontend is built ✅ 2023-07-16
+- [x] Look for information regarding the libraries used in the stack. ✅ 2023-07-16
 
 ## ❓List of questions that should be answered soon!
-- [ ] How are the rights managed in the backend?
-- [ ] Can I set the user rights in the frontend?
-- [ ] Who can access the frontend?
+- ❔How are the rights managed in the backend?
+  They are managed via a custom class to check the user access rights. So far, we have only **admin** and **super admin**.
+- ❔How are the rights managed in the frontend?
+  When the login is successful, the user access rights are stored into a store.
+- ❔Who can access the frontend?
+  Only users that logged in. Then, each view will control the user access right to display the information they can access.
 
 ## 📔 Journal
 
@@ -29,6 +38,8 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 - I [found a fork](https://github.com/pyb4430/full-stack-fastapi-postgresql) where the author updated packages up to Python 3.10. Going to try it to see if I can make it work.
 - It works! Now, I can play with to ensure it fits our needs.
 - So far, I was able to login on all the web application and have them display information regarding the project.
+- The stack is advanced and provides many features to be useful in production scenario.
+  However, isn't it too advanced for a team with beginners?
 
 ### 2023-07-15
 - Generated project doesn't work
