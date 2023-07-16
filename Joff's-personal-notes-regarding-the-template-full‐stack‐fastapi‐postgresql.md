@@ -1,6 +1,5 @@
 _Note: the information bellow are Joff's notes while trying to have the [full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql) working. Since it's a copy/paste from my note app (Obsidian), formatting might have some issues since the Markdown editors are different._
 
-
 2023-07-14 21:16 #project #active #fastapi #datascience 
 
 ## 🎯 Objective
@@ -13,7 +12,8 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 - [Link to the template](https://github.com/pyb4430/full-stack-fastapi-postgresql)
 
 ## 📒 Tasks
-- [ ] Ensure everything is working.
+- [x] Ensure everything is working. ✅ 2023-07-16
+- [ ] Check how to frontend is built
 - [ ] Look for information regarding the libraries used in the stack.
 
 ## 📔Journal
@@ -23,6 +23,7 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 - Current issue I am facing is related to a Python lib not compatible with Python > 3.8. Since Conda only support Python > 3.8, I'm starting to question wether or not we should use the template...
 - I [found a fork](https://github.com/pyb4430/full-stack-fastapi-postgresql) where the author updated packages up to Python 3.10. Going to try it to see if I can make it work.
 - It works! Now, I can play with to ensure it fits our needs.
+- So far, I was able to login on all the web application and have them display information regarding the project.
 
 ### 2023-07-15
 - Generated project doesn't work
@@ -33,6 +34,10 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 - Generation of a new project using this template
 
 ## 📝 Notes
+
+### Important
+Since I am using a fork of `tiangolo/full-stack-fastapi-postgresql`, I can find most of the information its repository.
+**When running into an issue, search in [the official repository issues](https://github.com/tiangolo/full-stack-fastapi-postgresql/issues) first.** 
 
 ### List of the different libraries
 #### Traefik
