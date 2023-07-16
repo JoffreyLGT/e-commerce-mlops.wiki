@@ -16,7 +16,12 @@ _Note: the information bellow are Joff's notes while trying to have the [full-st
 - [ ] Check how to frontend is built
 - [ ] Look for information regarding the libraries used in the stack.
 
-## 📔Journal
+## ❓List of questions that should be answered soon!
+- [ ] How are the rights managed in the backend?
+- [ ] Can I set the user rights in the frontend?
+- [ ] Who can access the frontend?
+
+## 📔 Journal
 
 ### 2023-07-16
 - Facing many more issues that were solved
