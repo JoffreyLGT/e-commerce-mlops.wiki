@@ -1,12 +1,13 @@
 _Note: the information bellow are Joff's notes while trying to have the [full-stack-fastapi-postgresql](https://github.com/tiangolo/full-stack-fastapi-postgresql) working. Since it's a copy/paste from my note app (Obsidian), formatting might have some issues since the Markdown editors are different._
 
+
 Started: 2023-07-14 21:16
 MOC: [[MLOPS Project Rakuten]]
-Tags: #project #active #fastapi #datascience 
+Tags: #project #dropped  #fastapi #datascience 
 
-## 🟠 Current state: on hold
+## 🔴 Current state: dropped
 Regarding the requirements of the project and the definition of done, I doubt it would be useful to use this stack. We would most probably spend more time learning technologies and libraries to understand the stack and build something around it instead to build something new from scratch and add extra technologies only when needed.
-This must be discussed with the team.
+As discussed with the team on the 2023-07-17, we are gonna start a need project from scratch and add only the tools we need. However, we will ise this template as a reference if needed!
 
 ## 🎯 Objective
 - Install the template provided by FastAPI to start with a decent boilerplate.
