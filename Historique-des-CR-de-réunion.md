@@ -1,3 +1,17 @@
+### 2023-07-17 Point de synthèse sur le template
+👥 Landry, Arnaud, Joffrey
+
+- Seul Joffrey a été en mesure de faire fonctionner le template grâce à un Fork.
+- Présentation de la stack technique par Joffrey.
+- La stack est de niveau avancé et nécessite des connaissances en développement Web (HTML, CSS et JS), Typescript, Vue.js, Celery et autre.
+- Utiliser ce template pour le projet est risqué, car nous ne maîtrisons pas la stack et, de ce fait, allant construire des choses sur une base principalement inconnue. De ce fait, tout peut s’écrouler sans que long ai un contrôle suffisant pour une remise en ligne rapide.
+- Création de l’architecture du projet.
+- Démo d’un cycle de développement avec Github (clone, branch, commit, push, pull request, validation et merge).
+- Prises de décision:
+	- Nous n’utiliserons pas le template pour le projet car trop compliqué.
+	- Nous allons partir d’un projet vide et ajouter nos briques techniques au fur et à mesure en fonction de nos besoins.
+- Prochaine reunion à planifier.
+
 ### 2023-07-12 Point d'organisation sur la création de l'API
 👥 Landry, Arnaud, Joffrey
 
