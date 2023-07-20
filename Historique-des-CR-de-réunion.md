@@ -1,3 +1,12 @@
+### 2023-07-20 Point d'avancement sur l'API
+👥 Landry, Arnaud, Joffrey
+
+- Présentation de l'état actuel de l'API.
+- Clone du repo sur la machine de Arnaud.
+- Mise en place et explication du fonctionnement du conteneur de développement.
+- Explication du fonctionnement du code, notamment de la librairie de migration de la BDD appelée alembic.
+- Prochaine réunion le 21 juillet à 10h (à confirmer)
+
 ### 2023-07-17 Point de synthèse sur le template
 👥 Landry, Arnaud, Joffrey
 
