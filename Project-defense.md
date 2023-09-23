@@ -28,10 +28,10 @@ sequenceDiagram
     B-->>B: Run type checkers
     B-->>-A: Fail!
     end
-    B->>-C: Push
+    B->>C: Push
     A->>+C: Create pull request
     alt On pull-request
-    C->>+D: Trigger actions
+    C->>-D: Trigger actions
     D-->>+D: Run formatters
     D-->>D: Run linters
     D-->>D: Run type checkers
