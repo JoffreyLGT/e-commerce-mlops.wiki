@@ -16,6 +16,7 @@ Sommaire
   - Déploiement sur Docker
   - API : requête via CURL + présentation docs
   - API : lancement tests unitaires (intégration) + affichage code coverage pour prouver qu'on test bien les endpoints
+  - Démo MLFlow
 
 Présentation
 
