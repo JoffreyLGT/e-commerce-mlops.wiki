@@ -1,9 +1,19 @@
-# Sommaire
+Sommaire
 
-- Présentation
-- 
+- Objectifs
+- Solution
+  - Diagramme d'architecture
+  - Forces et interconnexions
+- Datascience
+  - Liste des modèles
+  - Source des données + catégorie + répartition
+  - Résultats des modèles
+- API
+  - Choix de la solution
+  - Liste des endpoints
+  - 
 
-# Présentation
+Présentation
 
 - Solution permettant la catégorisation de produits
 - A partir de données textuelles et d'images
