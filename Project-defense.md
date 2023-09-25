@@ -1,4 +1,15 @@
-Rédiger ici le contenu de la présentation que nous allons faire lors de la soutenance.
+# Sommaire
+
+- Présentation
+- 
+
+# Présentation
+
+- Solution permettant la catégorisation de produits
+- A partir de données textuelles et d'images
+- S'intégrant à une architecture existante
+
+
 
 # Git hook et actions CI/CD
 
