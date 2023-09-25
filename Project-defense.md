@@ -1,4 +1,4 @@
-TODO :
+# TODO :
 - [ ] Intégration d'une partie CI/CD
 
 # Sommaire
