@@ -1,4 +1,7 @@
-Sommaire
+TODO :
+- [ ] Intégration d'une partie CI/CD
+
+# Sommaire
 
 - Objectifs
 - Solution
@@ -18,7 +21,7 @@ Sommaire
   - API : lancement tests unitaires (intégration) + affichage code coverage pour prouver qu'on test bien les endpoints
   - Démo MLFlow
 
-Présentation
+# Objectifs
 
 - Solution permettant la catégorisation de produits
 - A partir de données textuelles et d'images
