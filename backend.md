@@ -86,7 +86,7 @@ Importer la variable dans le fichier /app/crud/__init__.py. Cela permet d'avoir 
 
 Ouvrir un nouveau terminal et saisir la commande suivante :
 
-> alembic revision --autogenerate -m "{{description of what you did}}"
+`alembic revision --autogenerate -m "{{description of what you did}}"`
 
 La migration s'appliquera automatiquement lors du prochain redémarrage du dev container. Pour l'appliquer directement et, donc, mettre à jour la BDD, saisir la commande suivante :
 
