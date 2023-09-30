@@ -36,13 +36,17 @@ POSTGRES_SERVER=localhost
  
 
 [Conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#conteneur-de-d%C3%A9veloppement)
+
 Utilisation d'un conteneur Docker possédant tous les outils de développement.
 
 Voici les prérequis :
 
-[Visual Studio Code](https://code.visualstudio.com/)
-Extension VSCode [Dev Container](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
-[Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+* [Visual Studio Code](https://code.visualstudio.com/)
+* Extension VSCode [Dev Container](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+
+
 Une fois les prérequis installées, veuillez-suivre les étapes suivantes :
 
 Cloner le repo :
