@@ -90,11 +90,11 @@ Ouvrir un nouveau terminal et saisir la commande suivante :
 
 La migration s'appliquera automatiquement lors du prochain redémarrage du dev container. Pour l'appliquer directement et, donc, mettre à jour la BDD, saisir la commande suivante :
 
-> alembic upgrade head
+`> alembic upgrade head`
 
 Si besoin, il est possible de revenir en arrière sur les migrations en utilisant la commande :
 
-> alembic downgrade {{identifiant_révision}}
+`> alembic downgrade {{identifiant_révision}}`
 
 Ou de revenir en arrière sur toutes les migrations via la commande :
 
