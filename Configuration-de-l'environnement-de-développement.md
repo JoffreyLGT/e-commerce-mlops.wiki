@@ -50,8 +50,8 @@ Voici les prérequis :
 Une fois les prérequis installées, veuillez-suivre les étapes suivantes :
 
   1. Cloner le repo :
+       git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
 
-git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
   1. Ouvrir le projet dans VSCode.
 
   1. Ouvrir la palette des commandes (Cmd+Shift+p).
