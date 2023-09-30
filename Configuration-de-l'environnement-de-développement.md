@@ -13,25 +13,25 @@ Prérequis :
 
 Mise en place :
 
-  1. Cloner le repo :
-       git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
+   1. Cloner le repo :
+        git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
 
-  1. Ouvrir VSCode
+1.    Ouvrir VSCode
 
-  1. Cliquer sur File, Open Workspace from File...
+1.    Cliquer sur File, Open Workspace from File...
 
-  1. Sélectionner le fichier [e-commerce-mlops.code-workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/e-commerce-mlops.code-workspace)
+1.    Sélectionner le fichier [e-commerce-mlops.code-workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/e-commerce-mlops.code-workspace)
 
-  1. Ouvrir le fichier [.env](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.env) et vérifier que les variables d'environnement ci-dessous sont configurées avec ces valeurs :
+1.    Ouvrir le fichier [.env](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.env) et vérifier que les variables d'environnement ci-dessous sont configurées avec ces valeurs :
 
-   USE_DB_CONTAINER=true
-POSTGRES_SERVER=localhost
+    USE_DB_CONTAINER=true
+ POSTGRES_SERVER=localhost
 
-  1. Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
+1.    Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
 
       ./scripts/environment-setup.sh
 
-  1. Installer les [extensions recommandées dans le workspace.](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
+   Installer les [extensions recommandées dans le workspace.](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
 
  
 
