@@ -3,17 +3,27 @@
 Utilisation de la machine locale pour le développement permettant l'utilisation du GPU pour les tâches Tensorflow. Actuellement configuré pour les utilisateurs de MacOS.
 
 Prérequis :
-Système UNIX-like (Linux, MacOS). Les utilisateurs de Windows peuvent soit utiliser le [conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#dev-container) mis à disposition, soit installer un système Linux sur [WSL2](https://learn.microsoft.com/fr-fr/windows/wsl/install).
-[Visual Studio Code](https://code.visualstudio.com/)
-[Docker Desktop](https://www.docker.com/products/docker-desktop/)
-[Python 3.11](https://www.python.org/downloads/)
-[Poetry](https://python-poetry.org/docs/#installing-with-pipx) (installation via [pipx](https://pypa.github.io/pipx/) recommandée)
-[Pre-commit](https://pre-commit.com/) pour la gestion des hook Git.
+* Système UNIX-like (Linux, MacOS). Les utilisateurs de Windows peuvent soit utiliser le [conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#dev-container) mis à disposition, soit installer un système Linux sur [WSL2](https://learn.microsoft.com/fr-fr/windows/wsl/install).
+* [Visual Studio Code](https://code.visualstudio.com/)
+* [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+* [Python 3.11](https://www.python.org/downloads/)
+* [Poetry](https://python-poetry.org/docs/#installing-with-pipx) (installation via [pipx](https://pypa.github.io/pipx/) recommandée)
+* [Pre-commit](https://pre-commit.com/) pour la gestion des hook Git.
+
+
 Mise en place :
 
-Cloner le repo :
+  1. Cloner le repo :
+       git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
+ 
 
-git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
+
+
+
+
+
+
+
 Ouvrir VSCode
 
 Cliquer sur File, Open Workspace from File...
