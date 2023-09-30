@@ -27,6 +27,8 @@ Mise en place :
     USE_DB_CONTAINER=true
  POSTGRES_SERVER=localhost
 
+<!-- # TODO @landry-G01: re-organiser pour que le décompte se fasse rapidement -->
+
 1.    Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
 
       ./scripts/environment-setup.sh
