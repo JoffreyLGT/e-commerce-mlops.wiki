@@ -38,38 +38,38 @@ Ceux-ci utilisent [MLFlow](https://mlflow.org/) pour le suivi des metrics.
 Chaque script est documenté. Pour afficher l'aide, utiliser la commande --help.
 Exemple :
 
- Affiche l'aide du script train_image_model.py
-python -m scripts.train_image_model --help
+>  #Affiche l'aide du script train_image_model.py
+> python -m scripts.train_image_model --help
 
 Ce qui affiche :
 
-usage: train_image_model.py [-h] [--input-dir INPUT_DIR] [--output-dir OUTPUT_DIR] [--batch-size BATCH_SIZE]
-                            [--no-data-augmentation] [--train-patience TRAIN_PATIENCE] [--epochs EPOCHS] [--set-staging]
-                            [--registered-model REGISTERED_MODEL]
+> usage: train_image_model.py [-h] [--input-dir INPUT_DIR] [--output-dir OUTPUT_DIR] [--batch-size BATCH_SIZE]
+>                             [--no-data-augmentation] [--train-patience TRAIN_PATIENCE] [--epochs EPOCHS] [--set-staging]
+>                             [--registered-model REGISTERED_MODEL]
 
-Create and train a new image model using dataset provided with --input-dir, then save it to --output-dir with its performance
-statistics.
+> Create and train a new image model using dataset provided with --input-dir, then save it to --output-dir with its performance
+> statistics.
 
-required arguments:
-  --input-dir INPUT_DIR
-                        Directory containing the datasets to use.
-  --output-dir OUTPUT_DIR
-                        Directory to save trained model and stats.
+> required arguments:
+>   --input-dir INPUT_DIR
+>                         Directory containing the datasets to use.
+>   --output-dir OUTPUT_DIR
+>                         Directory to save trained model and stats.
 
-optional arguments:
-  --batch-size BATCH_SIZE
-                        Size of the batches to use for the training. Set as much as your machine allows. (default: 96)
-  --no-data-augmentation
-                        Add layers of data augmentation to avoid early overfitting. (default: True)
-  --train-patience TRAIN_PATIENCE
-                        Number of epoch to do without improvements before stopping the model training. (default: 10)
-  --epochs EPOCHS       Number of epochs to reach before stopping. Stops before if train-patience is reached. (default: 100)
-  --set-staging         Set new model version status as staging for 'fusion' model (default: False)
-  --registered-model REGISTERED_MODEL
-                        (default: image)
+> optional arguments:
+>   --batch-size BATCH_SIZE
+>                         Size of the batches to use for the training. Set as much as your machine allows. (default: 96)
+>   --no-data-augmentation
+>                         Add layers of data augmentation to avoid early overfitting. (default: True)
+>   --train-patience TRAIN_PATIENCE
+>                         Number of epoch to do without improvements before stopping the model training. (default: 10)
+>   --epochs EPOCHS       Number of epochs to reach before stopping. Stops before if train-patience is reached. (default: 100)
+>   --set-staging         Set new model version status as staging for 'fusion' model (default: False)
+>   --registered-model REGISTERED_MODEL
+>                         (default: image)
 
-help:
-  -h, --help            show this help message and exit
+> help:
+>   -h, --help            show this help message and exit
 
 
 [Mise en ligne d'une nouvelle version du modèle](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#mise-en-ligne-dune-nouvelle-version-du-mod%C3%A8le)
@@ -96,7 +96,7 @@ help:
 
 [Envoyer une requête sur le modèl](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#envoyer-une-requ%C3%AAte-sur-le-mod%C3%A8l)
    * Exemple de requête pour effectuer une prédiction sur le modèle Fusion :
-> Cliquer ici pour afficher la requête.
+
 > curl --location 'localhost:5002/invocations' \
 > --header 'Content-Type: application/json' \
 > --data '{
