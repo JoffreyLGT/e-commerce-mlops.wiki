@@ -1,6 +1,6 @@
 Permet de lancer l'API de catégorisation des produits.
 
-[Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
+### [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
 
 Le lancement de l'API en mode développement sur le conteneur se fait avec le script `start-reload.sh` :
 
@@ -12,7 +12,7 @@ http://localhost:8000/docs
 
 Une tâche portant le nom `Start API in reload mode` permet de lancer l'API en mode développement.
 
-[Monitoring et démarrage en mode staging / production](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#monitoring-et-d%C3%A9marrage-en-mode-staging--production)
+## [Monitoring et démarrage en mode staging / production](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#monitoring-et-d%C3%A9marrage-en-mode-staging--production)
 
 Le monitoring est mise en place avec la librairie [OpenTelemetry](https://opentelemetry.io/) permettant l'envoi des évènements sur plusieurs solutions du marché. Dans ce projet, nous utilisons la version Open Source de [SigNoz](https://signoz.io/).
 
@@ -22,7 +22,7 @@ Pour démarrer l'application avec la télémétrie, il faut exécuter le script 
 
 A noter que Signoz doit être installé sur votre machine et connecté sur le même réseau que le devcontainer.
 
-[Tests automatisés](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#tests-automatis%C3%A9s)
+# [Tests automatisés](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#tests-automatis%C3%A9s)
 
 Les tests sont exécutés par [Pytest](https://docs.pytest.org/en/7.4.x/). Ils se lancent soit via la fonction [Testing de VSCode](https://code.visualstudio.com/docs/python/testing#_run-tests), soit en exécutant la commande suivante:
 
