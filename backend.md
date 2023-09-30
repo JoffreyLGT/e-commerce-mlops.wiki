@@ -51,11 +51,6 @@ Check Tensorflow GPU support | Affiche un message pour indiquer si Tensorflow su
 Start PostgreSQL DB container | Démarre le conteneur db depuis le fichier docker-compose.yaml.
 Stop PostgreSQL DB container | Stop le conteneur db démarré depuis la tâche Start PostgreSQL DB container.
 
-Nom	Description
-Start API in reload mode	Lance l'API en mode reload, permettant de recharger automatiquement le code lorsqu'il est modifié.
-Check Tensorflow GPU support	Affiche un message pour indiquer si Tensorflow supporte des GPU dans l'environnement.
-Start PostgreSQL DB container	Démarre le conteneur db depuis le fichier [docker-compose.yaml](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/docker-compose.yaml).
-Stop PostgreSQL DB container	Stop le conteneur db démarré depuis la tâche Start PostgreSQL DB container.
 
 [Questions et réponses (backend)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#questions-et-r%C3%A9ponses-backend)
 
