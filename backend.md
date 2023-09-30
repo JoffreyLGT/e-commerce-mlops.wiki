@@ -98,5 +98,5 @@ Si besoin, il est possible de revenir en arrière sur les migrations en utilisan
 
 Ou de revenir en arrière sur toutes les migrations via la commande :
 
-`alembic downgrade base`
+> `alembic downgrade base`
 
