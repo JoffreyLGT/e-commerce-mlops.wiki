@@ -1,0 +1,1 @@
+[Local](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#local)
