@@ -1,6 +1,6 @@
 Permet de lancer l'API de catégorisation des produits.
 
-### [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
+# [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
 
 Le lancement de l'API en mode développement sur le conteneur se fait avec le script `start-reload.sh` :
 
