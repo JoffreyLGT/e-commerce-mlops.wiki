@@ -4,7 +4,9 @@ Permet de lancer l'API de catégorisation des produits.
 
 Le lancement de l'API en mode développement sur le conteneur se fait avec le script `start-reload.sh` :
 
-`./scripts/start-reload.sh`
+```shell
+./scripts/start-reload.sh
+```
 
 VSCode s'occupe automatiquement de la redirection du port 8000. Ouvrir l’adresse ci-dessous dans un navigateur Web sur la machine hôte pour afficher la documentation :
 
