@@ -4,7 +4,7 @@ Permet de lancer l'API de catégorisation des produits.
 
 Le lancement de l'API en mode développement sur le conteneur se fait avec le script start-reload.sh :
 
-> ./scripts/start-reload.sh
+`./scripts/start-reload.sh`
 
 VSCode s'occupe automatiquement de la redirection du port 8000. Ouvrir l’adresse ci-dessous dans un navigateur Web sur la machine hôte pour afficher la documentation :
 
@@ -18,7 +18,7 @@ Le monitoring est mise en place avec la librairie [OpenTelemetry](https://opente
 
 Pour démarrer l'application avec la télémétrie, il faut exécuter le script start-with-telemetry.sh :
 
-> ./scripts/start-with-telemetry.sh
+`./scripts/start-with-telemetry.sh`
 
 A noter que Signoz doit être installé sur votre machine et connecté sur le même réseau que le devcontainer.
 
@@ -26,7 +26,7 @@ A noter que Signoz doit être installé sur votre machine et connecté sur le m�
 
 Les tests sont exécutés par [Pytest](https://docs.pytest.org/en/7.4.x/). Ils se lancent soit via la fonction [Testing de VSCode](https://code.visualstudio.com/docs/python/testing#_run-tests), soit en exécutant la commande suivante:
 
-> poetry run ./scripts/start-tests.sh
+`poetry run ./scripts/start-tests.sh`
 
 [Git hook](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#git-hook)
 
