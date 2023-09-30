@@ -2,7 +2,7 @@ Permet de lancer l'API de catégorisation des produits.
 
 [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
 
-Le lancement de l'API en mode développement sur le conteneur se fait avec le script start-reload.sh :
+Le lancement de l'API en mode développement sur le conteneur se fait avec le script `start-reload.sh` :
 
 `./scripts/start-reload.sh`
 
@@ -10,13 +10,13 @@ VSCode s'occupe automatiquement de la redirection du port 8000. Ouvrir l’adres
 
 http://localhost:8000/docs
 
-Une tâche portant le nom Start API in reload mode permet de lancer l'API en mode développement.
+Une tâche portant le nom `Start API in reload mode` permet de lancer l'API en mode développement.
 
 [Monitoring et démarrage en mode staging / production](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#monitoring-et-d%C3%A9marrage-en-mode-staging--production)
 
 Le monitoring est mise en place avec la librairie [OpenTelemetry](https://opentelemetry.io/) permettant l'envoi des évènements sur plusieurs solutions du marché. Dans ce projet, nous utilisons la version Open Source de [SigNoz](https://signoz.io/).
 
-Pour démarrer l'application avec la télémétrie, il faut exécuter le script start-with-telemetry.sh :
+Pour démarrer l'application avec la télémétrie, il faut exécuter le script `start-with-telemetry.sh` :
 
 `./scripts/start-with-telemetry.sh`
 
