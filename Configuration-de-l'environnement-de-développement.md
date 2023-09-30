@@ -49,16 +49,16 @@ Voici les prérequis :
 
 Une fois les prérequis installées, veuillez-suivre les étapes suivantes :
 
-  1. Cloner le repo :
-       git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
+  1. 1. Cloner le repo :
+1.        git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
 
-  1. Ouvrir le projet dans VSCode.
+1.   1. Ouvrir le projet dans VSCode.
 
-  1. Ouvrir la palette des commandes (Cmd+Shift+p).
+1.   1. Ouvrir la palette des commandes (Cmd+Shift+p).
 
-  1. Saisir dev open workspace et sélectionner l'option Dev Containers: Open Workspace in Container....
+1.   1. Saisir dev open workspace et sélectionner l'option Dev Containers: Open Workspace in Container....
 
-  1. Sélectionner le fichier e-commerce-mlops.code-workspace.
+1.   1. Sélectionner le fichier e-commerce-mlops.code-workspace.
 
 La fenêtre de VSCode va se recharger et le conteneur de développement va se mettre en place.
 
