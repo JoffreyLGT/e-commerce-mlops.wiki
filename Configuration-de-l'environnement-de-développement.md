@@ -15,29 +15,25 @@ Mise en place :
 
   1. Cloner le repo :
        git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
- 
 
+  1. Ouvrir VSCode
 
+  1. Cliquer sur File, Open Workspace from File...
 
+  1. Sélectionner le fichier [e-commerce-mlops.code-workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/e-commerce-mlops.code-workspace)
 
-
-
-
-
-Ouvrir VSCode
-
-Cliquer sur File, Open Workspace from File...
-
-Sélectionner le fichier [e-commerce-mlops.code-workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/e-commerce-mlops.code-workspace)
-
-Ouvrir le fichier [.env](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.env) et vérifier que les variables d'environnement ci-dessous sont configurées avec ces valeurs :
+  1. Ouvrir le fichier [.env](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.env) et vérifier que les variables d'environnement ci-dessous sont configurées avec ces valeurs :
 
 USE_DB_CONTAINER=true
 POSTGRES_SERVER=localhost
-Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
 
-./scripts/environment-setup.sh
-Installer les [extensions recommandées dans le workspace.](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
+  1. Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
+
+      ./scripts/environment-setup.sh
+
+  1. Installer les [extensions recommandées dans le workspace.](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
+
+ 
 
 [Conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#conteneur-de-d%C3%A9veloppement)
 Utilisation d'un conteneur Docker possédant tous les outils de développement.
