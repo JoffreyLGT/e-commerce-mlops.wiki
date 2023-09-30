@@ -136,6 +136,8 @@ Ce qui affiche :
 
 * Le résultat contient l'objet JSON suivant :
 
+
+***
 {
     "predictions": [
         {
@@ -350,7 +352,4 @@ Ce qui affiche :
         }
     ]
 }
-
-***
-
 ***
