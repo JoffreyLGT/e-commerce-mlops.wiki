@@ -56,11 +56,11 @@ Stop PostgreSQL DB container | Stop le conteneur db démarré depuis la tâche
 
 ### [Comment ajouter ou modifier une table en BDD ?](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-ajouter-ou-modifier-une-table-en-bdd-)
 
-> TLDR : Ajouter ou modifier les modèles SQLAlchemy dans /app/models/, les schemas Pydantic dans /app/schemas/ et les outils CRUD d'interaction avec la BDD dans /app/crud/. Attention à bien mettre à jour les fichier __init__.py de ces modules ! Pour terminer, générer la migration alembic. Utiliser prediction_feedback comme exemple.
+> TLDR : Ajouter ou modifier les modèles SQLAlchemy dans `/app/models/`, les schemas Pydantic dans `/app/schemas/` et les outils CRUD d'interaction avec la BDD dans `/app/crud/`. Attention à bien mettre à jour les fichier `__init__.py` de ces modules ! Pour terminer, générer la migration alembic. Utiliser prediction_feedback comme exemple.
 
 1. Création du modèle SQLAlchemy
 
-Créer un nouveau fichier {{tableobjet}}.py dans le dossier/app/models. Définir la classe en utilisant SQLAlchemy et en la faisant hériter de la classeapp.database.base_class.Base.
+Créer un nouveau fichier `{{tableobjet}}.py` dans le dossier`/app/models`. Définir la classe en utilisant SQLAlchemy et en la faisant hériter de la classe `app.database.base_class.Base`.
 
 Importer la classe dans le fichier /app/models/__init__.py. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
 
@@ -68,19 +68,19 @@ Importer la classe dans le fichier /app/database/base.py. L'objectif ici est que
 
 2. Création du schéma Pydantic
 
-Créer un nouveau fichier {{tableobjet}}.py dans le dossier /app/schemas. Ouvrir le fichier /app/schemas/prediction_feedback.py et copier son contenu dans le nouveau fichier créé. Changer les classes pour qu'elles correspondent aux données du nouvel objet.
+Créer un nouveau fichier `{{tableobjet}}.py` dans le dossier `/app/schemas`. Ouvrir le fichier `/app/schemas/prediction_feedback.py` et copier son contenu dans le nouveau fichier créé. Changer les classes pour qu'elles correspondent aux données du nouvel objet.
 
-Importer la classe dans le fichier /app/schemas/__init__.py. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
+Importer la classe dans le fichier `/app/schemas/__init__.py`. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
 
 3. Création du CRUD
 
 Ce fichier va contenir les fonctions permettant d'interagir avec BDD.
 
-Créer un nouveau fichier crud_{{tableobjet}}.py dans le dossier /app/crud. Ouvrir le fichier /app/crud/crud_prediction_feedback.py et copier son contenu dans le nouveau fichier créé. Changer les types pour renseigner ceux précédemment créés.
+Créer un nouveau fichier `crud_{{tableobjet}}.py` dans le dossier `/app/crud`. Ouvrir le fichier `/app/crud/crud_prediction_feedback.py` et copier son contenu dans le nouveau fichier créé. Changer les types pour renseigner ceux précédemment créés.
 
 Ne pas oublier de terminer le fichier par l'instanciation de la classe dans une variable.
 
-Importer la variable dans le fichier /app/crud/__init__.py. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
+Importer la variable dans le fichier `/app/crud/__init__.py`. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
 
 4. Génération de la migration alembic
 
