@@ -51,7 +51,7 @@ docker system prune -a --volumes
 
  Add your values after
 
-# [Comment tester le projet sur d'autres architectures](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-tester-le-projet-sur-dautres-architectures)
+### [Comment tester le projet sur d'autres architectures](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-tester-le-projet-sur-dautres-architectures)
 
 Nous utilisons principalement des machines ARM (Apple Silicon) pour le développement du projet. Afin de pouvoir tester sur des machines de type AMD64, nous utilisons le conteneur de développement.
 
