@@ -8,6 +8,8 @@ Contient les fichiers commun à tout le projet, les sous-projets ainsi que des f
 
 [Continuous integration et Continuous delivery (CI/CD)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#continuous-integration-et-continuous-delivery-cicd)
 
+<!-- # TODO @landry-G01: Trouver le bon theme pour que le schema s'affiche -->
+
 sequenceDiagram
     box Local
     participant A as Developer
