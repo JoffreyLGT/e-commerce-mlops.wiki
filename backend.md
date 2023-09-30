@@ -66,13 +66,13 @@ Importer la classe dans le fichier /app/models/__init__.py. Cela permet d'avoir 
 
 Importer la classe dans le fichier /app/database/base.py. L'objectif ici est que la classe soit disponible lors de l'import de la classe Base dans la configuration alembic.
 
-1. Création du schéma Pydantic
+2. Création du schéma Pydantic
 
 Créer un nouveau fichier {{tableobjet}}.py dans le dossier /app/schemas. Ouvrir le fichier /app/schemas/prediction_feedback.py et copier son contenu dans le nouveau fichier créé. Changer les classes pour qu'elles correspondent aux données du nouvel objet.
 
 Importer la classe dans le fichier /app/schemas/__init__.py. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
 
-1. Création du CRUD
+3. Création du CRUD
 
 Ce fichier va contenir les fonctions permettant d'interagir avec BDD.
 
@@ -82,7 +82,7 @@ Ne pas oublier de terminer le fichier par l'instanciation de la classe dans une 
 
 Importer la variable dans le fichier /app/crud/__init__.py. Cela permet d'avoir une meilleure syntaxe d'import dans les autres fichiers.
 
-1. Génération de la migration alembic
+4. Génération de la migration alembic
 
 Ouvrir un nouveau terminal et saisir la commande suivante :
 
