@@ -1,6 +1,6 @@
 Permet de lancer l'API de catégorisation des produits.
 
-# [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
+### [Démarrage en mode développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#d%C3%A9marrage-en-mode-d%C3%A9veloppement)
 
 Le lancement de l'API en mode développement sur le conteneur se fait avec le script `start-reload.sh` :
 
@@ -12,7 +12,7 @@ http://localhost:8000/docs
 
 Une tâche portant le nom `Start API in reload mode` permet de lancer l'API en mode développement.
 
-## [Monitoring et démarrage en mode staging / production](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#monitoring-et-d%C3%A9marrage-en-mode-staging--production)
+### [Monitoring et démarrage en mode staging / production](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#monitoring-et-d%C3%A9marrage-en-mode-staging--production)
 
 Le monitoring est mise en place avec la librairie [OpenTelemetry](https://opentelemetry.io/) permettant l'envoi des évènements sur plusieurs solutions du marché. Dans ce projet, nous utilisons la version Open Source de [SigNoz](https://signoz.io/).
 
@@ -22,13 +22,13 @@ Pour démarrer l'application avec la télémétrie, il faut exécuter le script 
 
 A noter que Signoz doit être installé sur votre machine et connecté sur le même réseau que le devcontainer.
 
-# [Tests automatisés](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#tests-automatis%C3%A9s)
+### [Tests automatisés](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#tests-automatis%C3%A9s)
 
 Les tests sont exécutés par [Pytest](https://docs.pytest.org/en/7.4.x/). Ils se lancent soit via la fonction [Testing de VSCode](https://code.visualstudio.com/docs/python/testing#_run-tests), soit en exécutant la commande suivante:
 
 `poetry run ./scripts/start-tests.sh`
 
-[Git hook](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#git-hook)
+### [Git hook](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#git-hook)
 
 Les hook sont générés automatiquement dans le dossier [.git/hooks](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.git/hooks) par l'utilitaire [pre-commit](https://pre-commit.com/) lors de l'exécution de [scripts/environment-setup.sh](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/scripts/environment-setup.sh). Ceux-ci ont été sélectionnés pour être rapides et le moins intrusifs possible pour ne pas géner le workflow des développeurs.
 
@@ -38,7 +38,7 @@ Le projet en utilise trois types :
 * pre-push : analyse de code statique.
 * commit-msg : vérifie le message de commit pour s'assurer que celui-ci correspond à nos [standards.](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#messages-de-commit)
 
-[VSCode Tasks (backend)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#vscode-tasks-backend)
+### [VSCode Tasks (backend)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#vscode-tasks-backend)
 
 Les tâches ci-dessous sont disponibles :
 
@@ -52,9 +52,9 @@ Start PostgreSQL DB container | Démarre le conteneur db depuis le fichier do
 Stop PostgreSQL DB container | Stop le conteneur db démarré depuis la tâche Start PostgreSQL DB container.
 
 
-[Questions et réponses (backend)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#questions-et-r%C3%A9ponses-backend)
+## [Questions et réponses (backend)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#questions-et-r%C3%A9ponses-backend)
 
-[Comment ajouter ou modifier une table en BDD ?](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-ajouter-ou-modifier-une-table-en-bdd-)
+### [Comment ajouter ou modifier une table en BDD ?](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-ajouter-ou-modifier-une-table-en-bdd-)
 
 > TLDR : Ajouter ou modifier les modèles SQLAlchemy dans /app/models/, les schemas Pydantic dans /app/schemas/ et les outils CRUD d'interaction avec la BDD dans /app/crud/. Attention à bien mettre à jour les fichier __init__.py de ces modules ! Pour terminer, générer la migration alembic. Utiliser prediction_feedback comme exemple.
 
