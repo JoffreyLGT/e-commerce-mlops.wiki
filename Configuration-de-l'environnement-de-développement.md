@@ -24,8 +24,9 @@ Mise en place :
 
   1. Ouvrir le fichier [.env](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.env) et vérifier que les variables d'environnement ci-dessous sont configurées avec ces valeurs :
 
-USE_DB_CONTAINER=true
-POSTGRES_SERVER=localhost
+       USE_DB_CONTAINER=true
+       POSTGRES_SERVER=localhost
+
 
   1. Une fois le projet ouvert, ouvrir un terminal dans le dossier root, et saisir la commande ci-dessous :
 
