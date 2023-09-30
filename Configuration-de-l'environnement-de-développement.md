@@ -1,4 +1,4 @@
-[Local](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#local)
+### [Local](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#local)
 
 Utilisation de la machine locale pour le développement permettant l'utilisation du GPU pour les tâches Tensorflow. Actuellement configuré pour les utilisateurs de MacOS.
 
