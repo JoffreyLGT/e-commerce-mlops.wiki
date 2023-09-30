@@ -35,7 +35,7 @@ POSTGRES_SERVER=localhost
 
  
 
-[Conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#conteneur-de-d%C3%A9veloppement)
+### [Conteneur de développement](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#conteneur-de-d%C3%A9veloppement)
 
 Utilisation d'un conteneur Docker possédant tous les outils de développement.
 
@@ -49,22 +49,22 @@ Voici les prérequis :
 
 Une fois les prérequis installées, veuillez-suivre les étapes suivantes :
 
-Cloner le repo :
+  1. Cloner le repo :
 
 git clone https://github.com/JoffreyLGT/e-commerce-mlops.git
-Ouvrir le projet dans VSCode.
+  1. Ouvrir le projet dans VSCode.
 
-Ouvrir la palette des commandes (Cmd+Shift+p).
+  1. Ouvrir la palette des commandes (Cmd+Shift+p).
 
-Saisir dev open workspace et sélectionner l'option Dev Containers: Open Workspace in Container....
+  1. Saisir dev open workspace et sélectionner l'option Dev Containers: Open Workspace in Container....
 
-Sélectionner le fichier e-commerce-mlops.code-workspace.
+  1. Sélectionner le fichier e-commerce-mlops.code-workspace.
 
 La fenêtre de VSCode va se recharger et le conteneur de développement va se mettre en place.
 
 Les [extensions recommandées dans le workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions) sont installées automatiquement. Cependant, VSCode peut afficher des notifications lors de leur installation, notamment Pylance indiquant que l'extension Python n'est pas détectée. Il faut simplement les fermer sans les prendre en compte.
 
-[Extensions](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
+### [Extensions](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#extensions)
 Le workspace contient une liste d'extensions recommandées. Pour les installer, ouvrir la Command Palette (CMD + Shift + p ou via le menu View > Command Palette...) et rechercher Extensions: Show Recommended Extensions.
 
 Sur la ligne WORKSPACE RECOMMENDATION, cliquer sur Install workspace Recommended Extensions.
