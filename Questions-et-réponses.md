@@ -49,7 +49,7 @@ docker system prune -a --volumes
 
 #:schema https://json.schemastore.org/ruff.json
 
-# Add your values after
+ Add your values after
 
 # [Comment tester le projet sur d'autres architectures](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-tester-le-projet-sur-dautres-architectures)
 
