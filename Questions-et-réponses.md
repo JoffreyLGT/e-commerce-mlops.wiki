@@ -1,64 +1,68 @@
 Cette section concerne les outils en général. Chaque sous-projet a sa propre section :
 
-* [root](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#root-q&a)
-* [backend](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#backend-q&a)
-* [datascience](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#datascience-q&a)
+- [root](#root-q&a)
+- [backend](#backend-q&a)
+- [datascience](#datascience-q&a)
 
-# [Docker m'indique que je le disque de la VM est plein](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#docker-mindique-que-je-le-disque-de-la-vm-est-plein)
+### Docker m'indique que je le disque de la VM est plein
 
 Docker stocke les images, containers et volumes dans un disque virtuel. Celui-ci a une taille définie dans les paramêtres de Docker Desktop.
 
 Pour solutionner cette erreur, deux solutions :
 
-1. Augmenter la taille du disque via Docker Desktop, rubrique Settings.
-1. Vider tout le contenu du disque et repartir de zéro avec la commande ci-dessous :
+1. Augmenter la taille du disque via Docker Desktop, rubrique `Settings`.
+2. Vider tout le contenu du disque et repartir de zéro avec la commande ci-dessous :
 
+```shell
 docker system prune -a --volumes
+```
 
-# [Mon ordinateur surchauffe pendant le développement / utilisation intensive du CPU](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#mon-ordinateur-surchauffe-pendant-le-d%C3%A9veloppement--utilisation-intensive-du-cpu)
+### Mon ordinateur surchauffe pendant le développement / utilisation intensive du CPU
 
-   * Ouvrir le moniteur d'activité pour repérer le processus utilisant le CPU.
+- Ouvrir le moniteur d'activité pour repérer le processus utilisant le CPU.
+- S'il s'agit de `code helper (plugin)`, noter le PID.
+- Quitter complètement VSCode (`Cmd + Q` sur MacOS)
 
-   * S'il s'agit de code helper (plugin), noter le PID.
+    Si le processus disparait, relancer VSCode et attendre quelques minutes. Si le processus ne revient pas, tout est de nouveau en ordre. Sinon, continuer les étapes ci-dessous.
 
-   * Quitter complètement VSCode (Cmd + Q sur MacOS)
+- Ouvrir un terminal et saisir la commande suivante en replaçant 67377 par le PID noté précédemment :
 
-   Si le processus disparait, relancer VSCode et attendre quelques minutes. Si le processus ne revient pas, tout est de 
-   nouveau en ordre. Sinon, continuer les étapes ci-dessous.
+    ```shell
+    ps aux | grep 67377
+    ```
 
-   * Ouvrir un terminal et saisir la commande suivante en replaçant 67377 par le PID noté précédemment :
+- Le résultat de la commande à le format suivant :
 
-      ps aux | grep 67377
+    ```text
+    joffrey 67377 110.4  8.1 1587151776 1351248   ??  R     4:35PM  29:40.37 [...] /Users/joffrey/.vscode/extensions/ms-python.vscode-pylance-2023.8.30/dist [...]
+    ```
 
-   * Le résultat de la commande à le format suivant :
+    *Note : [...] indique que le contenu a été tronqué.*
 
-      joffrey 67377 110.4  8.1 1587151776 1351248   ??  R     4:35PM  29:40.37 [...] /Users/joffrey/.vscode/extensions/ms-python.vscode-pylance-2023.8.30/dist [...]
+    En analysant la ligne, nous constatons la mention `/.vscode/extensions/ms-python.vscode-pylance-2023.8.30/` : [Pylance](#language-server--pylance) est donc le coupable.
 
-    Note : [...] indique que le contenu a été tronqué.
+### Comment renseigner le schéma d'un fichier TOML pour bénéficier de l'auto-completion ?
 
-    En analysant la ligne, nous constatons la mention /.vscode/extensions/ms-python.vscode-pylance-2023.8.30/ : [Pylance]. 
-    (https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#language-server--pylance) est donc le coupable.
+- Ouvrir le site [Schemastore.org](https://www.schemastore.org/json/) et rechercher le schéma correspondant à votre fichier.
+- Ouvrir votre fichier TOML.
+- Insérer la valeur ci-dessous en première ligne du fichier :
 
-# [Comment renseigner le schéma d'un fichier TOML pour bénéficier de l'auto-completion ?](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-renseigner-le-sch%C3%A9ma-dun-fichier-toml-pour-b%C3%A9n%C3%A9ficier-de-lauto-completion-)
+    ```toml
+    #:schema https://json.schemastore.org/ruff.json
 
-* Ouvrir le site [Schemastore.org](https://www.schemastore.org/json/) et rechercher le schéma correspondant à votre fichier.
+    # Add your values after
+    ```
 
-* Ouvrir votre fichier TOML.
+### Comment tester le projet sur d'autres architectures
 
-* Insérer la valeur ci-dessous en première ligne du fichier :
-
-#:schema https://json.schemastore.org/ruff.json
-
- Add your values after
-
-### [Comment tester le projet sur d'autres architectures](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#comment-tester-le-projet-sur-dautres-architectures)
-
-Nous utilisons principalement des machines ARM (Apple Silicon) pour le développement du projet. Afin de pouvoir tester sur des machines de type AMD64, nous utilisons le conteneur de développement.
+Nous utilisons principalement des machines ARM (Apple Silicon) pour le développement du projet.
+Afin de pouvoir tester sur des machines de type AMD64, nous utilisons le conteneur de développement.
 
 Pour cela, il faut :
 
-* Ouvrir le fichier [.devcontainer/Dockerfile](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/.devcontainer/Dockerfile)
+- Ouvrir le fichier [.devcontainer/Dockerfile](.devcontainer/Dockerfile)
+- Modifier la première ligne pour y ajouter `--platform=linux/amd64` comme ceci :
 
-* Modifier la première ligne pour y ajouter --platform=linux/amd64 comme ceci :
-
-FROM --platform=linux/amd64 mcr.microsoft.com/devcontainers/python:1-3.11-bullseye
+    ```dockerfile
+    FROM --platform=linux/amd64 mcr.microsoft.com/devcontainers/python:1-3.11-bullseye
+    ```
