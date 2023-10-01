@@ -1,15 +1,14 @@
-Un workspace VSCode est mis à disposition à la racine du projet sous le nom [e-commerce-mlops.code-workspace](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/e-commerce-mlops.code-workspace). Il est fortement recommandé de l'utiliser.
+Un workspace VSCode est mis à disposition à la racine du projet sous le nom *[e-commerce-mlops.code-workspace](e-commerce-mlops.code-workspace)*. **Il est fortement recommandé de l'utiliser.**
 
 Il s'agit d'un multi-root workspace configuré pour permettre un fonctionnement optimal des sous-projets. Chaque sous-projet contient des tâches VSCode permettant d'exécuter les fonctions principales.
 
-[root (racine du projet)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#root-racine-du-projet)
+### root (racine du projet)
 
 Contient les fichiers commun à tout le projet, les sous-projets ainsi que des fichiers utilisés dans les sous-projets.
 
-[Continuous integration et Continuous delivery (CI/CD)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#continuous-integration-et-continuous-delivery-cicd)
+### Continuous integration et Continuous delivery (CI/CD)
 
-<!-- # TODO @landry-G01: Trouver le bon theme pour que le schema s'affiche -->
-
+```mermaid
 sequenceDiagram
     box Local
     participant A as Developer
@@ -45,34 +44,28 @@ sequenceDiagram
     D-->>D: Run unit tests
     D-->>-C: Send results
     end
+```
 
-
-[Symlinks](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#symlinks)
+#### Symlinks
 
 Attention, certains fichiers sont référencés comme symlinks dans les sous-projets:
+| File      | Sub-projects                  |
+| --        | --                            |
+| .env      | backend, datascience          |
+| mypy.ini  | backend, datascience          |
+| ruff.toml | backend, datascience          |
 
-
-
-File | Sub-projects
--- | --
-.env | backend, datascience
-mypy.ini | backend, datascience
-ruff.toml | backend, datascience
-
-<br class="Apple-interchange-newline">
-
-[VSCode Tasks (root)](https://github.com/JoffreyLGT/e-commerce-mlops/blob/main/README.md#vscode-tasks-root)
+#### VSCode Tasks (root)
 
 Les tâches ci-dessous sont disponibles :
+| Nom       | Description                |
+| --        | --                            |
+| Run all Git hooks  | Permet de lancer tous les hook Git sans faire d'action Git.          |
+| Run Git pre-commit hooks  | Permet de lancer les hook git de pre-commit sans avoir à faire de commit.          |
+| Run Git pre-push hooks  | Permet de lancer les hook Git de pre-push sans avoir à faire de commit.          |
 
+<a id="root-q&a" />
 
+#### Questions et réponses (root)
 
-Nom | Description
--- | --
-Run all Git hooks | Permet de lancer tous les hook Git sans faire d'action Git.
-Run Git pre-commit hooks | Permet de lancer les hook git de pre-commit sans avoir à faire de commit.
-Run Git pre-push hooks | Permet de lancer les hook Git de pre-push sans avoir à faire de commit.
-
-
-
-
+Rien pour le moment.
