@@ -124,3 +124,31 @@ sequenceDiagram
     D-->>-C: Send results
     end
 ```
+
+```mermaid
+sequenceDiagram
+    actor A as Developer
+    box Github
+    participant C as Git repository
+    participant D as Github Actions
+    end
+    participant E as Docker Hub
+    activate A
+    A->>C: Release new version
+    deactivate A
+    activate C
+    C->>D: Trigger publish action
+    deactivate C
+    activate D
+    D->>D: Generate changelog
+    D->>D: Calculate new version number
+    D->>D: Generate package
+    D->>C: Publish package
+    D->>D: Compile container images
+    deactivate D
+    D->>E: Public container images
+    activate E
+    deactivate E
+
+   
+```
